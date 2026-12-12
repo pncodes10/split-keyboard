@@ -2,14 +2,12 @@
 
 Layout: `layout/variants/60/s1.json`, key data in `layout/keys.json` (63 keys). Design notes: `docs/DESIGN.md`.
 
-Research date: 2026-12-12. Prices are as shown in search results on that date, in the currency symbol shown
+Research date: 2026-12-12. Prices are as shown on that date (shop pages on the phone, or search results), in the currency symbol shown
 (`$` or `₹`). Shops often change prices, stock and kit contents; check every listing before buying.
 
-**Verification status.** No shop page was opened in this research. The shop hosts could not be resolved from the
-research environment, so every price and product detail below is from a search snippet and is marked "snippet only".
-Where a detail could not be confirmed, the text says so.
-
----
+**Verification status.** Shop pages were opened on the owner's Android phone (Chrome, through Phone Pilot) on
+2026-12-12, because this container cannot reach shop hosts. Rows in section 2 marked "page-verified via phone" were
+opened there. Rows marked "snippet only" come from search results and were not opened.
 
 ## 1. Keycap tally (from `layout/keys.json`)
 
@@ -146,25 +144,27 @@ Total check: 46 + 8 + 2 + 1 + 1 + 3 + 2 = 63.
 
 ## 2. Shopping list
 
-Prices: as shown in snippets on 2026-12-12. "Page-verified" means a shop page was opened; none was, so every row
-is snippet only. Where a link was seen but the price could not be tied to that exact link, the cell says so.
+Prices: as shown on 2026-12-12. Rows marked **page-verified via phone** were opened in Chrome on the owner's Android
+phone through Phone Pilot on 2026-12-12 (this container cannot reach shop hosts). Rows marked **snippet only** come
+from search results and were not opened. Currency is as shown: `$` (USD), `Rs.` or `₹` (INR).
 
 ### a. Keycap set with a split spacebar and 1.25u bottom-row keys
 
 | Item | Shop | URL | Price (as shown) | Covers | Stock | Status |
 |---|---|---|---|---|---|---|
-| Cherry PBT split spacebar pair (2.25u + 2.75u, convex) | Keeb.io | https://keeb.io/products/cherry-pbt-split-spacebar-keycaps | $3.99 | 2.25u and 2.75u bottom-row spacebars only; no 1.25u | not shown | snippet only |
-| Cherry profile double-shot PBT full set (Grey/White/Blue) | Keychron | https://www.keychron.com/collections/all-keycaps/products/double-shot-pbt-cherry-full-set-keycap-set-grey-white-and-blue | $39.99 regular (sale price not shown) | 60% layout; split spacebar and 1.25u count not confirmed; one listing showed "Sold out" | may be out of stock | snippet only |
-| NicePBT Noel (Cherry profile set) | Cannonkeys | https://cannonkeys.com/products/nicepbt-noel | not shown | spacebars listed as 1.25u, 2u, 2.25u, 2.75u, 6.25u, 7u; full set coverage not confirmed | not shown | snippet only; price not seen |
-| Cherry split spacebar set with extra B key (ceramic) | Cerakey (H set split spacebar) | https://www.cerakey.com/products/h-set-split-spacebar | not shown | two split spacebars (2.25u, 2.75u) plus one extra B key; profile not confirmed | not shown | snippet only; price not seen |
-| Double-shot PBT set with split spacebar (ANSI) | Wooting | https://wooting.io/product/wooting-double-shot-pbt-backlit-keycap-set | not shown | snippet says it includes 2.75u, 1.25u and 2.25u split-spacebar keys; compatibility with this board not confirmed | not shown | snippet only; price not seen |
-| Cherry split spacebar kit (Epomaker module) | Epomaker | https://epomaker.com/products/epomaker-split-spacebar-module | not shown | convex 2.25u and 2.75u split spacebars in black or white | not shown | snippet only; price not seen |
+| Cherry PBT Split Spacebar Keycaps (convex 2.25u + 2.75u, Cherry profile, pair) | Keeb.io | https://keeb.io/products/cherry-pbt-split-spacebar-keycaps | $3.99 | Two split spacebars, 2.25u and 2.75u. Page: "Comes with stabilizer stems so they mount just like standard spacebars." No 1.25u keys. | "ADD TO CART" button shown; no sold-out text | **page-verified via phone, 2026-12-12** |
+| Cherry Profile Double-Shot PBT Full Set Keycaps, Grey White and Blue (SKU PBT-12) | Keychron | https://www.keychron.com/collections/all-keycaps/products/double-shot-pbt-cherry-full-set-keycap-set-grey-white-and-blue | $39.99 regular | Only one version offered: "Full Set (218 keys)". The page's layout charts are images. The 2.25u, 2.75u and 1.25u counts could not be read from them. No separate 60% kit. | "Add to Cart" button shown; no sold-out text | **page-verified via phone, 2026-12-12**; kit counts not confirmed |
+| NicePBT Noel, Latin legends (Cherry profile) | Cannonkeys | https://cannonkeys.com/products/nicepbt-noel | Rs. 7,600.00 (INR storefront) | Page text: "Keycap Profile - Cherry"; "Spacebars Included - 1.25u, 2u, 2.25u, 2.75u, 6.25u, 7u"; "Shifts Included - 1.25u, 1.75u, 2u, 2x 2.25u, 2.75u"; "Novelties - Esc, ANSI Enter, Bottom Row (1.25u, 1.5u)"; "The kit even includes split spacebars". Quantities per size not stated. | "Add to cart" shown; "Pickup available at RI Warehouse, Usually ready in 2-4 days" | **page-verified via phone, 2026-12-12**; 1.25u count not confirmed |
+| Cerakey H set split spacebar (ceramic; 2.25u + 2.75u + extra B) | Cerakey | https://www.cerakey.com/products/h-set-split-spacebar | not shown | profile not confirmed | not shown | snippet only |
+| Wooting Double-Shot PBT (includes split-spacebar keys) | Wooting | https://wooting.io/product/wooting-double-shot-pbt-backlit-keycap-set | not shown | snippet says 2.75u, 1.25u, 2.25u split-spacebar keys; compatibility with this board not confirmed | not shown | snippet only |
+| Cherry split spacebar kit (Epomaker module) | Epomaker | https://epomaker.com/products/epomaker-split-spacebar-module | not shown | convex 2.25u and 2.75u split spacebars, black or white | not shown | snippet only |
 
 Notes:
-- No single set found was confirmed to include the 1.25u count, the split bar and the 60% layout together.
-  The cheapest workable combination found is the Keeb.io split pair plus a 60% Cherry set, and the 1.25u count
-  must be checked on the set's page.
-- The Newegg 60% Cherry set at $45.99 (with a 6.25u bar) is not useful here because it has no split bar.
+- The USD option is Keeb.io ($3.99) plus Keychron ($39.99). The Keychron 1.25u count is still unconfirmed.
+- The Cannonkeys NicePBT Noel page text says it includes split spacebars and 1.25u bottom-row keys. Its price is only
+  shown in INR (Rs. 7,600.00) and no conversion rate was checked, so it is not put into the USD total.
+- On the Keychron page, tapping a layout tab ("100% / TKL / 60%") opened the Keychron home page. No product was
+  added or bought.
 
 ### b. Uniform profile (DSA or XDA) or blank packs by size
 
@@ -187,7 +187,8 @@ Notes:
 
 | Type | Item | Shop | URL | Price (as shown) | Pack | Status |
 |---|---|---|---|---|---|---|
-| Budget linear | Gateron Milky Yellow Pro, 5-pin, pre-lubed, 50gf | Newegg | https://www.newegg.com/p/3C6-00S7-006Y3 (link seen in search; pairing with this price not confirmed) | $31.99 | 70 | snippet only |
+| Budget linear, 5-pin, pre-lubed, 50gf | Gateron Milky Yellow Pro V2 Linear Switches, 72PCS (GUYEKS) | Newegg | https://www.newegg.com/p/pl?d=gateron+milky+yellow+pro+70+pcs (Newegg search results, opened on phone; the product page itself would not open) | $36.99, FREE SHIPPING from United States | 72 | **page-verified via phone (search results), 2026-12-12**; listing page not opened |
+| Same search, second seller | Gateron Milky Yellow Pro V2 Pre-lubed 5-Pin 50gf Linear Switches for All MX | Newegg (seller in Hong Kong) | same search URL as above | $50.18, FREE SHIPPING from Hong Kong | not shown | **page-verified via phone (search results)** |
 | Budget linear (3-pin) | Gateron Linear Yellow, OEM | Newegg | not captured | $37.09 | 70 | snippet only; 3-pin, check PCB |
 | Budget linear | Gateron Oil King (price from Divinikey; not the 70-pack) | Divinikey | https://divinikey.com/collections/staff-pick-switches/products/gateron-oil-king-linear-switches | $11.70 per 18 ($0.65 each) | 18 (70 not offered in snippet) | snippet only |
 | Budget linear | Gateron Oil King | Newegg | not captured | not shown | 70 | 70-pack exists; price not seen |
@@ -197,13 +198,13 @@ Notes:
 | Clicky | Kailh x NovelKeys Box Jade | Drop | https://drop.com/buy/kailh-x-novelkeys-box-jade-mx-mechanical-switches | price hidden until login | 70, 90 or 110 | snippet only |
 
 Notes:
-- The Newegg 70-pack listings were the only 70-count options found. Their snippets could not be matched to exact
-  product URLs for every row, so the link column says "not captured" where the link was not paired with the price.
+- The link https://www.newegg.com/p/3C6-00S7-006Y3, given in the earlier search results, is a dead page on the phone
+  ("Sorry, We can't find this Item"). Do not use it.
 - Switch type labels (for example "Brown" for Gateron Jade) were taken from listing names, not from the switch
   specs; check the listing.
 - Oil King's 55gf and 5-pin pre-lube come from a Newegg/Desertcart listing snippet, not from Divinikey. A 70-pack at
-  Divinikey's $0.65 each would be about $45.50, but Divinikey does not show a 70-pack in the snippet, so that is
-  arithmetic, not a listed price.
+  Divinikey's $0.65 each would be about $45.50, but Divinikey does not show a 70-pack, so that is arithmetic, not a
+  listed price.
 - kbd.news lists market averages (Box Jade $0.38, Gateron G Pro 3.0 Brown $0.18 per switch from four offers each);
   these were not checked against a shop page.
 
@@ -211,63 +212,69 @@ Notes:
 
 | Item | Shop | URL | Price (as shown) | Sizes | Status |
 |---|---|---|---|---|---|
-| Durock V2 screw-in stabilizers | Divinikey | https://divinikey.com/products/durock-v2-stabilizers-screw-in | not shown | 2u, 6.25u, 7u (kit: 4 x 2u, 1 x 6.25u, 1 x 7u) | snippet only |
+| Durock V2 Stabilizers Screw-In, 2U variant | Divinikey | https://divinikey.com/products/durock-v2-stabilizers-screw-in | Rs. 400.00 (regular price, 2U variant) | Variants 2U, 6.25U, 7U; colours Smokey Clear, Clear, Black. Page does not say how many units a 2U option contains. | **SOLD OUT** ("Sold out" button, disabled) | **page-verified via phone, 2026-12-12** |
+| Durock Clear Screw-In Stabilizers V2 | StackSKB | https://stackskb.com/product-category/stabilizers/?mfr=durock | ₹1,595.00 to ₹2,365.00 (Inc. GST), "Price range" shown on the card | Option list not opened (the Select options control did not open here). Pack contents not confirmed. | "Select options" shown (in stock per listing) | **page-verified via phone (category card)**; variant not confirmed |
+| Genuine Cherry MX Plate Mount Stabilizers 2U | StackSKB | (category page above) | ₹100.00 (Inc. GST) | 2U, plate-mount | "Add to basket" shown | **page-verified via phone (category card)**; plate-mount, NOT for this board |
 | Durock V2 screw-in, clear, 4 x 2u | Central Computer | https://www.centralcomputer.com/durock-v2-screw-in-stabilizer-clear-4x-2u-stabilizers-1x-6-25u-7u-stabilizer.html | not shown | 4 x 2u + 1 x 6.25u/7u | snippet only |
 | Durock V3 screw-in stabilizers | Divinikey | https://divinikey.com/products/durock-v3-stabilizers-screw-in | not shown | 4 x 2u, 1 x 6.25u, 1 x 7u; or single 2u; designed for 1.6 mm PCB | snippet only |
-| Durock V2 screw-in stabilizers (India) | StackSKB | https://stackskb.com/product-category/stabilizers/?mfr=durock | ₹1,595 to ₹2,365 incl. GST (range across variants) | 2u sets (kit contents not shown) | snippet only |
 | Everglide PCB-mount screw-in set | Drop | https://drop.com/buy/everglide-pcb-mount-screw-in-stabilizer-set | not shown | sizes not confirmed | snippet only |
 | Akko screw-in stabilizer | Akko | https://akkogear.eu/products/akko-screw-in-stabilizer | not shown | sizes not confirmed; no washers included | snippet only |
 
 Notes:
 - The Durock sizes found are 2u, 6.25u and 7u. The 2.25u and 2.75u positions use 2u units (see section 1), so the
-  2u packs are the ones to buy.
+  2u options are the ones to buy. This is unverified (see caveats).
+- The Divinikey Durock V2 2U variant was sold out on 2026-12-12, so the StackSKB listing is the only Durock
+  screw-in price found that is in stock.
 - Clip-in (plate-mount) stabilizers are not suitable while the design has no plate.
 
 ---
 
-## 3. Recommended basket
+## 3. Recommended basket (revised 2026-12-12)
 
-The basket covers every key. It uses the Cherry-profile route, which is the cheapest route found for the split bar.
-It needs three checks before ordering (see section 4).
+| Part | Item | Shop | Qty | Price (as shown) | Subtotal (USD) | Status |
+|---|---|---|---|---|---|---|
+| Split spacebar pair, 2.25u + 2.75u | Cherry PBT Split Spacebar Keycaps | Keeb.io | 1 pair | $3.99 | $3.99 | page-verified via phone |
+| Base set (Cherry profile, full set) | Cherry Profile Double-Shot PBT Full Set Keycaps, Grey White and Blue | Keychron | 1 | $39.99 | $39.99 | page-verified via phone; 1.25u count not confirmed |
+| Switches, linear, 5-pin, pre-lubed, 72 pc | Gateron Milky Yellow Pro V2 Linear Switches, 72PCS (GUYEKS) | Newegg | 1 | $36.99 | $36.99 | price from Newegg search results; listing page not opened |
+| Screw-in stabilizers, 6 x 2u | Durock Clear Screw-In Stabilizers V2 | StackSKB | 1 variant (to be chosen) | ₹1,595.00 to ₹2,365.00 (Inc. GST) | not priced in USD | page-verified range; the variant with at least 6 x 2U is not confirmed |
+| Optional 1.25u spare, only if the full set has fewer than 8 x 1.25u | not priced | | 0 to 1 | not found | not priced | unconfirmed |
 
-| Part | Item | Shop | Qty | Price (as shown) | Subtotal |
-|---|---|---|---|---|---|
-| Split spacebar pair | Cherry PBT split spacebars, 2.25u + 2.75u | Keeb.io | 1 pair | $3.99 | $3.99 |
-| Base set (60%, Cherry profile) | Keychron Cherry profile double-shot PBT full set (Grey/White/Blue) | Keychron | 1 | $39.99 | $39.99 |
-| 1.25u bottom-row spare, only if the set has 7 x 1.25u | not priced (see checks) | | 0 to 1 | not found | not priced |
-| Switches (linear, budget, spares included) | Gateron Milky Yellow Pro, 5-pin, pre-lubed, 70 pc | Newegg | 1 | $31.99 | $31.99 |
-| Screw-in stabilizers, 6 positions (6 x 2u needed) | Durock V2 screw-in, 4 x 2u per pack | Divinikey / Central Computer / StackSKB | 2 packs (8 x 2u, 2 spare) | not shown; StackSKB ₹1,595 to ₹2,365 | not priced |
+**Known USD total: $80.97** (keycaps $43.98 + switches $36.99), plus the stabilizers (INR, see above), any extra
+1.25u keycap, shipping and import duty or tax. Not included: any shipping cost (not shown on the pages checked).
 
-**Known total: $75.97** (keycaps $43.98 + switches $31.99), plus stabilizers (price not seen), any extra 1.25u
-keycap (price not seen), shipping, duties and tax. Not included: the Keychron set's sale price, if any.
+Alternative keycap route (INR): Cannonkeys NicePBT Noel, Latin, Rs. 7,600.00. Its page text lists split spacebars and
+1.25u bottom-row keys, and it is in stock. This replaces the Keeb.io and Keychron pair. It is not converted to USD.
 
 Why this basket:
-- Keycaps: the split pair is the only confirmed 2.25u + 2.75u source found. The Keychron set is the only Cherry 60%
-  full set found with a price. Its split bar and 1.25u count are not confirmed, which is why check 1 below matters.
-- Switches: the 70-pack is the lowest price found for a 70-plus count. It is linear, so tactile or clicky users
-  should swap in one of the alternatives in section 2c.
-- Stabilizers: 6 x 2u units needed. The Durock V2 4 x 2u pack is the most common option found. Whether 2u units fit 2.25u
-  and 2.75u keys is unverified (see section 1).
+- Keycaps: the Keeb.io pair is the only confirmed 2.25u + 2.75u split-spacebar product with a page price. The Keychron
+  set is the only USD full set priced. Its split bar and 1.25u counts are not confirmed.
+- Switches: the 72-pack at $36.99 is the lowest USD price on a 70-plus linear pack found on the phone. It is linear;
+  tactile or clicky users should use the alternatives in section 2c.
+- Stabilizers: 6 x 2u needed. The StackSKB Durock V2 listing is in stock but the variant contents are not confirmed.
+  Divinikey's Durock V2 is sold out.
 
 ---
 
 ## 4. Caveats
 
-- **Prices change.** Every price here is from a search snippet on 2026-12-12. Check each listing before buying.
-- **Check kit contents before buying.** For the Keychron set, confirm: (1) 8 x 1.25u or more; (2) the 60% layout
-  with a 1.5u backslash and a 1.5u Tab; (3) whether the split bar is included or needs the Keeb.io pair. If it has
-  only 7 x 1.25u, buy one more 1.25u bottom-row key of the same profile.
+- **Prices and stock change.** Every price here is from 2026-12-12. Check each listing before buying.
+- **Phone-verified pages.** The rows marked "page-verified via phone" were opened on the owner's phone on
+  2026-12-12. Newegg listing pages would not open; their prices are from search results. StackSKB variant options
+  would not open.
+- **Check kit contents before buying.** For the Keychron set, the 1.25u and split-bar counts are inside images and
+  could not be read. For the Cannonkeys set, quantities per size are not stated. If a set has fewer than 8 x 1.25u,
+  buy one more 1.25u bottom-row key of the same profile.
 - **Row and profile.** Cherry and OEM profile keycaps are row-specific. Bottom-row keys must be bottom-row keycaps.
   A DSA or XDA set avoids the problem but looks different.
 - **Stabilizer type.** Confirm the PCB has screw holes for PCB-mount (screw-in) stabilizers before buying. The design
-  has no plate, so clip-in stabilizers do not fit. Check the stabilizer footprint in KiCad.
-- **2u stabilizers on 2.25u and 2.75u keys are unverified.** Confirm on a stabilizer product page that the kit has
-  at least 6 x 2u units (housing spacing 23.8 mm) before buying.
-- **Shipping and duties.** Newegg listings were shown shipping from China (one snippet). Shipping, duties and tax
-  are not included in any total.
-- **Indian shops.** StackSKB was checked for stabilizers only (one price range found). Meckeys has no stabilizer
-  or keycap listing confirmed, and its shipping terms for India were not found. Rectangles was not searched.
-- **Not page-verified.** Every row in section 2 is snippet only. A page-verified check of the top three items
-  (Keychron set, Keeb.io pair, Durock V2 pack) is the next step.
+  has no plate, so clip-in stabilizers do not fit. Check the stabilizer footprint in KiCad. StackSKB's
+  "Genuine Cherry MX Plate Mount Stabilizers 2U" is plate-mount and must not be bought for this board.
+- **2u stabilizers on 2.25u and 2.75u keys are unverified.** This came from the project coordinator, not from any
+  page opened. Confirm on a stabilizer product page that the kit has at least 6 x 2u units (housing spacing 23.8 mm).
+- **Indian storefronts.** Divinikey and Cannonkeys show INR prices in this session, and StackSKB shows ₹ prices
+  including GST. No exchange rate was checked, so INR items are not in the USD total.
+- **Shipping and duties.** Not included in any total.
 - **Switch types.** Some switch type labels (Box Jade, Gateron Jade "Brown") came from listing names and need
   checking against the spec sheet.
+- **Not checked.** Cerakey, Wooting, Epomaker, Central Computer, Drop, Akko and the switch and keycap rows marked
+  snippet only were not opened. Meckeys and Rectangles were not opened on the phone.
