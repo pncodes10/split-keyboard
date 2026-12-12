@@ -1,0 +1,6 @@
+tooling/build/
+*.jar
+*.tgz
+__pycache__/
+*.kicad_pcb-bak
+*-backups/
