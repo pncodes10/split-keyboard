@@ -133,14 +133,14 @@ Total check: 46 + 8 + 2 + 1 + 1 + 3 + 2 = 63.
   stabilizers need a plate. This layout is PCB-mount soldered with no plate yet ("plate TBD"), so screw-in is the
   only type that fits without a plate. The repository does not show whether the stabilizer footprints have screw
   holes. Check the footprint in KiCad before buying screw-in parts.
-- **2.25u and 2.75u on 2u wire (unverified).** The claim that 2.25u and 2.75u keys use the same 2u-spacing wire
-  as a 2u key on most stabilizers could not be confirmed. Search results did not give wire spacing for 2.25u or
-  2.75u. Check the wire and housing spacing on a stabilizer's product page or in the community guides before buying.
-  If the claim is wrong, 2.25u and 2.75u screw-in stabilizers must be bought separately, and no shop listing found
-  in this research sells them.
-- **Screw-in kits found sell 2u, 6.25u and 7u only.** Durock V2 is sold as 4 x 2u, 1 x 6.25u and 1 x 7u. The
-  6.25u and 7u pieces are not usable here. The 4 x 2u pack is one short of the 6 stabilizers needed, so buy two
-  packs, or one pack plus another 2u set. This assumes the 2u wire fits the 2.25u and 2.75u keys (see above).
+- **2.25u and 2.75u use 2u stabilizers (unverified by this research).** The project coordinator's understanding is
+  that in MX keyboards every key from 2u up to 2.75u uses the same 2u stabilizer (housing spacing 23.8 mm, about
+  0.94 in), and only 6.25u and 7u spacebars use the longer ones. No page in this research confirmed it, so confirm
+  it on a stabilizer product page before buying. The 6 positions then need 6 x 2u PCB-mount screw-in stabilizers:
+  Bksp 2u, LShift 2.25u, Enter 2.25u, left Space 2.25u, RShift 2.75u, right Space 2.75u.
+- **Screw-in kits found sell 2u, 6.25u and 7u units.** Durock V2 is sold as packs of 4 x 2u, plus a 6.25u and a 7u
+  unit. The 6.25u and 7u units are not used here. Two 4 x 2u packs give 8 x 2u (6 used, 2 spare). A single kit
+  works only if it contains at least 6 x 2u units. Confirm that count on the product page.
 
 ---
 
@@ -219,8 +219,8 @@ Notes:
 | Akko screw-in stabilizer | Akko | https://akkogear.eu/products/akko-screw-in-stabilizer | not shown | sizes not confirmed; no washers included | snippet only |
 
 Notes:
-- No screw-in stabilizer in 2.25u or 2.75u was found in any shop result. The Durock sizes found are 2u, 6.25u
-  and 7u. This is the gap in section 2d.
+- The Durock sizes found are 2u, 6.25u and 7u. The 2.25u and 2.75u positions use 2u units (see section 1), so the
+  2u packs are the ones to buy.
 - Clip-in (plate-mount) stabilizers are not suitable while the design has no plate.
 
 ---
@@ -236,7 +236,7 @@ It needs three checks before ordering (see section 4).
 | Base set (60%, Cherry profile) | Keychron Cherry profile double-shot PBT full set (Grey/White/Blue) | Keychron | 1 | $39.99 | $39.99 |
 | 1.25u bottom-row spare, only if the set has 7 x 1.25u | not priced (see checks) | | 0 to 1 | not found | not priced |
 | Switches (linear, budget, spares included) | Gateron Milky Yellow Pro, 5-pin, pre-lubed, 70 pc | Newegg | 1 | $31.99 | $31.99 |
-| Screw-in stabilizers, 6 positions | Durock V2 screw-in, 4 x 2u per pack | Divinikey / Central Computer / StackSKB | 2 packs | not shown; StackSKB ₹1,595 to ₹2,365 | not priced |
+| Screw-in stabilizers, 6 positions (6 x 2u needed) | Durock V2 screw-in, 4 x 2u per pack | Divinikey / Central Computer / StackSKB | 2 packs (8 x 2u, 2 spare) | not shown; StackSKB ₹1,595 to ₹2,365 | not priced |
 
 **Known total: $75.97** (keycaps $43.98 + switches $31.99), plus stabilizers (price not seen), any extra 1.25u
 keycap (price not seen), shipping, duties and tax. Not included: the Keychron set's sale price, if any.
@@ -246,7 +246,7 @@ Why this basket:
   full set found with a price. Its split bar and 1.25u count are not confirmed, which is why check 1 below matters.
 - Switches: the 70-pack is the lowest price found for a 70-plus count. It is linear, so tactile or clicky users
   should swap in one of the alternatives in section 2c.
-- Stabilizers: 6 units needed. The Durock V2 4 x 2u pack is the most common option found. Whether 2u wire fits 2.25u
+- Stabilizers: 6 x 2u units needed. The Durock V2 4 x 2u pack is the most common option found. Whether 2u units fit 2.25u
   and 2.75u keys is unverified (see section 1).
 
 ---
@@ -261,8 +261,8 @@ Why this basket:
   A DSA or XDA set avoids the problem but looks different.
 - **Stabilizer type.** Confirm the PCB has screw holes for PCB-mount (screw-in) stabilizers before buying. The design
   has no plate, so clip-in stabilizers do not fit. Check the stabilizer footprint in KiCad.
-- **2u wire on 2.25u and 2.75u keys is unverified.** Confirm the wire and housing spacing on a stabilizer
-  product page before buying a 2u kit for the 2.25u and 2.75u positions.
+- **2u stabilizers on 2.25u and 2.75u keys are unverified.** Confirm on a stabilizer product page that the kit has
+  at least 6 x 2u units (housing spacing 23.8 mm) before buying.
 - **Shipping and duties.** Newegg listings were shown shipping from China (one snippet). Shipping, duties and tax
   are not included in any total.
 - **Indian shops.** StackSKB was checked for stabilizers only (one price range found). Meckeys has no stabilizer
