@@ -11,3 +11,5 @@ Each SVG shows a joined view (halves pushed together) and a split view (with rot
 | [opt4 Mirrored Bookends](opt4.svg) (recommended by the planner) | 46 / 48 | 9.5u / 9.5u | 18.25u (348 mm) rectangle | Two identical 9.5u x 6u rectangles; left 2-column media/utility block (Mute, Play, Vol-, Vol+, Prev, Next, BT, Lock) plus PrtSc and LFn; right side is a stock 75% |
 
 All four fit the nice!nano pin budget (<= 15 matrix pins per half).
+
+The split view of every option (including the 10 deg tilt of opt2) is checked for left/right overlap by `render.py`; opt2 keeps its 1.5u gap (minimum clearance between halves 0.41u). Split-60% options are in [60/](60/README.md).

@@ -1,0 +1,282 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="644" viewBox="0 0 960 644" font-family="sans-serif" font-size="11">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="30" y="30" font-size="16" font-weight="bold">Balanced 60 (two equal halves, mirrored mod rows) - left 34 / right 34</text>
+<text x="30" y="54" font-size="12">Stock letter stagger kept. Left gets a 1u outer column (Esc, Vol+, Vol-, Mute) so ` has its own key where stock Esc</text>
+<text x="30" y="70" font-size="12">sits; right is a stock 60% right half with RShift 1.75u + Del. Identical mirrored mod rows: Ctrl 1.5, Win/Menu 1.25, Alt</text>
+<text x="30" y="86" font-size="12">1.25, Fn 1.25, Space 2.75 each side, meeting at the centre line. 34 + 34 keys, halves 8.25u / 8.5u, joined = 16u x 5u</text>
+<text x="30" y="102" font-size="12">rectangle.</text>
+<text x="30" y="130" font-size="13" font-weight="bold">Joined (halves pushed together, 16.00u wide)</text>
+<polygon points="30.0,142.0 72.0,142.0 72.0,184.0 30.0,184.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="51.0" y="166.8" text-anchor="middle" font-size="11">Esc</text>
+<polygon points="72.0,142.0 114.0,142.0 114.0,184.0 72.0,184.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="93.0" y="166.8" text-anchor="middle" font-size="11">`</text>
+<polygon points="114.0,142.0 156.0,142.0 156.0,184.0 114.0,184.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="135.0" y="166.8" text-anchor="middle" font-size="11">1</text>
+<polygon points="156.0,142.0 198.0,142.0 198.0,184.0 156.0,184.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="177.0" y="166.8" text-anchor="middle" font-size="11">2</text>
+<polygon points="198.0,142.0 240.0,142.0 240.0,184.0 198.0,184.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="219.0" y="166.8" text-anchor="middle" font-size="11">3</text>
+<polygon points="240.0,142.0 282.0,142.0 282.0,184.0 240.0,184.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="261.0" y="166.8" text-anchor="middle" font-size="11">4</text>
+<polygon points="282.0,142.0 324.0,142.0 324.0,184.0 282.0,184.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="303.0" y="166.8" text-anchor="middle" font-size="11">5</text>
+<polygon points="324.0,142.0 366.0,142.0 366.0,184.0 324.0,184.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="345.0" y="166.8" text-anchor="middle" font-size="11">6</text>
+<polygon points="30.0,184.0 72.0,184.0 72.0,226.0 30.0,226.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="51.0" y="208.8" text-anchor="middle" font-size="11">Vol+</text>
+<polygon points="72.0,184.0 135.0,184.0 135.0,226.0 72.0,226.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="103.5" y="208.8" text-anchor="middle" font-size="11">Tab</text>
+<polygon points="135.0,184.0 177.0,184.0 177.0,226.0 135.0,226.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="156.0" y="208.8" text-anchor="middle" font-size="11">Q</text>
+<polygon points="177.0,184.0 219.0,184.0 219.0,226.0 177.0,226.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="198.0" y="208.8" text-anchor="middle" font-size="11">W</text>
+<polygon points="219.0,184.0 261.0,184.0 261.0,226.0 219.0,226.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="240.0" y="208.8" text-anchor="middle" font-size="11">E</text>
+<polygon points="261.0,184.0 303.0,184.0 303.0,226.0 261.0,226.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="282.0" y="208.8" text-anchor="middle" font-size="11">R</text>
+<polygon points="303.0,184.0 345.0,184.0 345.0,226.0 303.0,226.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="324.0" y="208.8" text-anchor="middle" font-size="11">T</text>
+<polygon points="30.0,226.0 72.0,226.0 72.0,268.0 30.0,268.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="51.0" y="250.8" text-anchor="middle" font-size="11">Vol-</text>
+<polygon points="72.0,226.0 145.5,226.0 145.5,268.0 72.0,268.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="108.8" y="250.8" text-anchor="middle" font-size="11">Caps</text>
+<polygon points="145.5,226.0 187.5,226.0 187.5,268.0 145.5,268.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="166.5" y="250.8" text-anchor="middle" font-size="11">A</text>
+<polygon points="187.5,226.0 229.5,226.0 229.5,268.0 187.5,268.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="208.5" y="250.8" text-anchor="middle" font-size="11">S</text>
+<polygon points="229.5,226.0 271.5,226.0 271.5,268.0 229.5,268.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="250.5" y="250.8" text-anchor="middle" font-size="11">D</text>
+<polygon points="271.5,226.0 313.5,226.0 313.5,268.0 271.5,268.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="292.5" y="250.8" text-anchor="middle" font-size="11">F</text>
+<polygon points="313.5,226.0 355.5,226.0 355.5,268.0 313.5,268.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="334.5" y="250.8" text-anchor="middle" font-size="11">G</text>
+<polygon points="30.0,268.0 72.0,268.0 72.0,310.0 30.0,310.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="51.0" y="292.9" text-anchor="middle" font-size="11">Mute</text>
+<polygon points="72.0,268.0 166.5,268.0 166.5,310.0 72.0,310.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="119.2" y="291.8" text-anchor="middle" font-size="8">LShift</text>
+<polygon points="166.5,268.0 208.5,268.0 208.5,310.0 166.5,310.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="187.5" y="292.9" text-anchor="middle" font-size="11">Z</text>
+<polygon points="208.5,268.0 250.5,268.0 250.5,310.0 208.5,310.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="229.5" y="292.9" text-anchor="middle" font-size="11">X</text>
+<polygon points="250.5,268.0 292.5,268.0 292.5,310.0 250.5,310.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="271.5" y="292.9" text-anchor="middle" font-size="11">C</text>
+<polygon points="292.5,268.0 334.5,268.0 334.5,310.0 292.5,310.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="313.5" y="292.9" text-anchor="middle" font-size="11">V</text>
+<polygon points="334.5,268.0 376.5,268.0 376.5,310.0 334.5,310.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="355.5" y="292.9" text-anchor="middle" font-size="11">B</text>
+<polygon points="30.0,310.0 93.0,310.0 93.0,352.0 30.0,352.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="61.5" y="334.9" text-anchor="middle" font-size="11">Ctrl</text>
+<polygon points="93.0,310.0 145.5,310.0 145.5,352.0 93.0,352.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="119.2" y="334.9" text-anchor="middle" font-size="11">Win</text>
+<polygon points="145.5,310.0 198.0,310.0 198.0,352.0 145.5,352.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="171.8" y="334.9" text-anchor="middle" font-size="11">Alt</text>
+<polygon points="198.0,310.0 250.5,310.0 250.5,352.0 198.0,352.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="224.2" y="334.9" text-anchor="middle" font-size="11">LFn</text>
+<polygon points="250.5,310.0 366.0,310.0 366.0,352.0 250.5,352.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="308.2" y="333.8" text-anchor="middle" font-size="8">Space</text>
+<polygon points="366.0,142.0 408.0,142.0 408.0,184.0 366.0,184.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="387.0" y="166.8" text-anchor="middle" font-size="11">7</text>
+<polygon points="408.0,142.0 450.0,142.0 450.0,184.0 408.0,184.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="429.0" y="166.8" text-anchor="middle" font-size="11">8</text>
+<polygon points="450.0,142.0 492.0,142.0 492.0,184.0 450.0,184.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="471.0" y="166.8" text-anchor="middle" font-size="11">9</text>
+<polygon points="492.0,142.0 534.0,142.0 534.0,184.0 492.0,184.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="513.0" y="166.8" text-anchor="middle" font-size="11">0</text>
+<polygon points="534.0,142.0 576.0,142.0 576.0,184.0 534.0,184.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="555.0" y="166.8" text-anchor="middle" font-size="11">-</text>
+<polygon points="576.0,142.0 618.0,142.0 618.0,184.0 576.0,184.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="597.0" y="166.8" text-anchor="middle" font-size="11">=</text>
+<polygon points="618.0,142.0 702.0,142.0 702.0,184.0 618.0,184.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="660.0" y="166.8" text-anchor="middle" font-size="11">Bksp</text>
+<polygon points="345.0,184.0 387.0,184.0 387.0,226.0 345.0,226.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="366.0" y="208.8" text-anchor="middle" font-size="11">Y</text>
+<polygon points="387.0,184.0 429.0,184.0 429.0,226.0 387.0,226.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="408.0" y="208.8" text-anchor="middle" font-size="11">U</text>
+<polygon points="429.0,184.0 471.0,184.0 471.0,226.0 429.0,226.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="450.0" y="208.8" text-anchor="middle" font-size="11">I</text>
+<polygon points="471.0,184.0 513.0,184.0 513.0,226.0 471.0,226.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="492.0" y="208.8" text-anchor="middle" font-size="11">O</text>
+<polygon points="513.0,184.0 555.0,184.0 555.0,226.0 513.0,226.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="534.0" y="208.8" text-anchor="middle" font-size="11">P</text>
+<polygon points="555.0,184.0 597.0,184.0 597.0,226.0 555.0,226.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="576.0" y="208.8" text-anchor="middle" font-size="11">[</text>
+<polygon points="597.0,184.0 639.0,184.0 639.0,226.0 597.0,226.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="618.0" y="208.8" text-anchor="middle" font-size="11">]</text>
+<polygon points="639.0,184.0 702.0,184.0 702.0,226.0 639.0,226.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="670.5" y="208.8" text-anchor="middle" font-size="11">\</text>
+<polygon points="355.5,226.0 397.5,226.0 397.5,268.0 355.5,268.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="376.5" y="250.8" text-anchor="middle" font-size="11">H</text>
+<polygon points="397.5,226.0 439.5,226.0 439.5,268.0 397.5,268.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="418.5" y="250.8" text-anchor="middle" font-size="11">J</text>
+<polygon points="439.5,226.0 481.5,226.0 481.5,268.0 439.5,268.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="460.5" y="250.8" text-anchor="middle" font-size="11">K</text>
+<polygon points="481.5,226.0 523.5,226.0 523.5,268.0 481.5,268.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="502.5" y="250.8" text-anchor="middle" font-size="11">L</text>
+<polygon points="523.5,226.0 565.5,226.0 565.5,268.0 523.5,268.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="544.5" y="250.8" text-anchor="middle" font-size="11">;</text>
+<polygon points="565.5,226.0 607.5,226.0 607.5,268.0 565.5,268.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="586.5" y="250.8" text-anchor="middle" font-size="11">'</text>
+<polygon points="607.5,226.0 702.0,226.0 702.0,268.0 607.5,268.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="654.8" y="249.8" text-anchor="middle" font-size="8">Enter</text>
+<polygon points="376.5,268.0 418.5,268.0 418.5,310.0 376.5,310.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="397.5" y="292.9" text-anchor="middle" font-size="11">N</text>
+<polygon points="418.5,268.0 460.5,268.0 460.5,310.0 418.5,310.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="439.5" y="292.9" text-anchor="middle" font-size="11">M</text>
+<polygon points="460.5,268.0 502.5,268.0 502.5,310.0 460.5,310.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="481.5" y="292.9" text-anchor="middle" font-size="11">,</text>
+<polygon points="502.5,268.0 544.5,268.0 544.5,310.0 502.5,310.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="523.5" y="292.9" text-anchor="middle" font-size="11">.</text>
+<polygon points="544.5,268.0 586.5,268.0 586.5,310.0 544.5,310.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="565.5" y="292.9" text-anchor="middle" font-size="11">/</text>
+<polygon points="586.5,268.0 660.0,268.0 660.0,310.0 586.5,310.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="623.2" y="291.8" text-anchor="middle" font-size="8">RShift</text>
+<polygon points="660.0,268.0 702.0,268.0 702.0,310.0 660.0,310.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="681.0" y="292.9" text-anchor="middle" font-size="11">Del</text>
+<polygon points="366.0,310.0 481.5,310.0 481.5,352.0 366.0,352.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="423.8" y="333.8" text-anchor="middle" font-size="8">Space</text>
+<polygon points="481.5,310.0 534.0,310.0 534.0,352.0 481.5,352.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="507.8" y="334.9" text-anchor="middle" font-size="11">RFn</text>
+<polygon points="534.0,310.0 586.5,310.0 586.5,352.0 534.0,352.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="560.2" y="334.9" text-anchor="middle" font-size="11">RAlt</text>
+<polygon points="586.5,310.0 639.0,310.0 639.0,352.0 586.5,352.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="612.8" y="334.9" text-anchor="middle" font-size="11">Menu</text>
+<polygon points="639.0,310.0 702.0,310.0 702.0,352.0 639.0,352.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="670.5" y="333.8" text-anchor="middle" font-size="8">RCtrl</text>
+<text x="30" y="392" font-size="13" font-weight="bold">Split (rotation left 0 deg / right 0 deg, gap 1.00u)</text>
+<polygon points="30.0,404.0 72.0,404.0 72.0,446.0 30.0,446.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="51.0" y="428.9" text-anchor="middle" font-size="11">Esc</text>
+<polygon points="72.0,404.0 114.0,404.0 114.0,446.0 72.0,446.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="93.0" y="428.9" text-anchor="middle" font-size="11">`</text>
+<polygon points="114.0,404.0 156.0,404.0 156.0,446.0 114.0,446.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="135.0" y="428.9" text-anchor="middle" font-size="11">1</text>
+<polygon points="156.0,404.0 198.0,404.0 198.0,446.0 156.0,446.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="177.0" y="428.9" text-anchor="middle" font-size="11">2</text>
+<polygon points="198.0,404.0 240.0,404.0 240.0,446.0 198.0,446.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="219.0" y="428.9" text-anchor="middle" font-size="11">3</text>
+<polygon points="240.0,404.0 282.0,404.0 282.0,446.0 240.0,446.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="261.0" y="428.9" text-anchor="middle" font-size="11">4</text>
+<polygon points="282.0,404.0 324.0,404.0 324.0,446.0 282.0,446.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="303.0" y="428.9" text-anchor="middle" font-size="11">5</text>
+<polygon points="324.0,404.0 366.0,404.0 366.0,446.0 324.0,446.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="345.0" y="428.9" text-anchor="middle" font-size="11">6</text>
+<polygon points="30.0,446.0 72.0,446.0 72.0,488.0 30.0,488.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="51.0" y="470.9" text-anchor="middle" font-size="11">Vol+</text>
+<polygon points="72.0,446.0 135.0,446.0 135.0,488.0 72.0,488.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="103.5" y="470.9" text-anchor="middle" font-size="11">Tab</text>
+<polygon points="135.0,446.0 177.0,446.0 177.0,488.0 135.0,488.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="156.0" y="470.9" text-anchor="middle" font-size="11">Q</text>
+<polygon points="177.0,446.0 219.0,446.0 219.0,488.0 177.0,488.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="198.0" y="470.9" text-anchor="middle" font-size="11">W</text>
+<polygon points="219.0,446.0 261.0,446.0 261.0,488.0 219.0,488.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="240.0" y="470.9" text-anchor="middle" font-size="11">E</text>
+<polygon points="261.0,446.0 303.0,446.0 303.0,488.0 261.0,488.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="282.0" y="470.9" text-anchor="middle" font-size="11">R</text>
+<polygon points="303.0,446.0 345.0,446.0 345.0,488.0 303.0,488.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="324.0" y="470.9" text-anchor="middle" font-size="11">T</text>
+<polygon points="30.0,488.0 72.0,488.0 72.0,530.0 30.0,530.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="51.0" y="512.9" text-anchor="middle" font-size="11">Vol-</text>
+<polygon points="72.0,488.0 145.5,488.0 145.5,530.0 72.0,530.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="108.8" y="512.9" text-anchor="middle" font-size="11">Caps</text>
+<polygon points="145.5,488.0 187.5,488.0 187.5,530.0 145.5,530.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="166.5" y="512.9" text-anchor="middle" font-size="11">A</text>
+<polygon points="187.5,488.0 229.5,488.0 229.5,530.0 187.5,530.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="208.5" y="512.9" text-anchor="middle" font-size="11">S</text>
+<polygon points="229.5,488.0 271.5,488.0 271.5,530.0 229.5,530.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="250.5" y="512.9" text-anchor="middle" font-size="11">D</text>
+<polygon points="271.5,488.0 313.5,488.0 313.5,530.0 271.5,530.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="292.5" y="512.9" text-anchor="middle" font-size="11">F</text>
+<polygon points="313.5,488.0 355.5,488.0 355.5,530.0 313.5,530.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="334.5" y="512.9" text-anchor="middle" font-size="11">G</text>
+<polygon points="30.0,530.0 72.0,530.0 72.0,572.0 30.0,572.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="51.0" y="554.9" text-anchor="middle" font-size="11">Mute</text>
+<polygon points="72.0,530.0 166.5,530.0 166.5,572.0 72.0,572.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="119.2" y="553.8" text-anchor="middle" font-size="8">LShift</text>
+<polygon points="166.5,530.0 208.5,530.0 208.5,572.0 166.5,572.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="187.5" y="554.9" text-anchor="middle" font-size="11">Z</text>
+<polygon points="208.5,530.0 250.5,530.0 250.5,572.0 208.5,572.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="229.5" y="554.9" text-anchor="middle" font-size="11">X</text>
+<polygon points="250.5,530.0 292.5,530.0 292.5,572.0 250.5,572.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="271.5" y="554.9" text-anchor="middle" font-size="11">C</text>
+<polygon points="292.5,530.0 334.5,530.0 334.5,572.0 292.5,572.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="313.5" y="554.9" text-anchor="middle" font-size="11">V</text>
+<polygon points="334.5,530.0 376.5,530.0 376.5,572.0 334.5,572.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="355.5" y="554.9" text-anchor="middle" font-size="11">B</text>
+<polygon points="30.0,572.0 93.0,572.0 93.0,614.0 30.0,614.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="61.5" y="596.9" text-anchor="middle" font-size="11">Ctrl</text>
+<polygon points="93.0,572.0 145.5,572.0 145.5,614.0 93.0,614.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="119.2" y="596.9" text-anchor="middle" font-size="11">Win</text>
+<polygon points="145.5,572.0 198.0,572.0 198.0,614.0 145.5,614.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="171.8" y="596.9" text-anchor="middle" font-size="11">Alt</text>
+<polygon points="198.0,572.0 250.5,572.0 250.5,614.0 198.0,614.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="224.2" y="596.9" text-anchor="middle" font-size="11">LFn</text>
+<polygon points="250.5,572.0 366.0,572.0 366.0,614.0 250.5,614.0" fill="#c8d8f0" stroke="#333" stroke-linejoin="round"/>
+<text x="308.2" y="595.8" text-anchor="middle" font-size="8">Space</text>
+<polygon points="439.5,404.0 481.5,404.0 481.5,446.0 439.5,446.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="460.5" y="428.9" text-anchor="middle" font-size="11">7</text>
+<polygon points="481.5,404.0 523.5,404.0 523.5,446.0 481.5,446.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="502.5" y="428.9" text-anchor="middle" font-size="11">8</text>
+<polygon points="523.5,404.0 565.5,404.0 565.5,446.0 523.5,446.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="544.5" y="428.9" text-anchor="middle" font-size="11">9</text>
+<polygon points="565.5,404.0 607.5,404.0 607.5,446.0 565.5,446.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="586.5" y="428.9" text-anchor="middle" font-size="11">0</text>
+<polygon points="607.5,404.0 649.5,404.0 649.5,446.0 607.5,446.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="628.5" y="428.9" text-anchor="middle" font-size="11">-</text>
+<polygon points="649.5,404.0 691.5,404.0 691.5,446.0 649.5,446.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="670.5" y="428.9" text-anchor="middle" font-size="11">=</text>
+<polygon points="691.5,404.0 775.5,404.0 775.5,446.0 691.5,446.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="733.5" y="428.9" text-anchor="middle" font-size="11">Bksp</text>
+<polygon points="418.5,446.0 460.5,446.0 460.5,488.0 418.5,488.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="439.5" y="470.9" text-anchor="middle" font-size="11">Y</text>
+<polygon points="460.5,446.0 502.5,446.0 502.5,488.0 460.5,488.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="481.5" y="470.9" text-anchor="middle" font-size="11">U</text>
+<polygon points="502.5,446.0 544.5,446.0 544.5,488.0 502.5,488.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="523.5" y="470.9" text-anchor="middle" font-size="11">I</text>
+<polygon points="544.5,446.0 586.5,446.0 586.5,488.0 544.5,488.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="565.5" y="470.9" text-anchor="middle" font-size="11">O</text>
+<polygon points="586.5,446.0 628.5,446.0 628.5,488.0 586.5,488.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="607.5" y="470.9" text-anchor="middle" font-size="11">P</text>
+<polygon points="628.5,446.0 670.5,446.0 670.5,488.0 628.5,488.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="649.5" y="470.9" text-anchor="middle" font-size="11">[</text>
+<polygon points="670.5,446.0 712.5,446.0 712.5,488.0 670.5,488.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="691.5" y="470.9" text-anchor="middle" font-size="11">]</text>
+<polygon points="712.5,446.0 775.5,446.0 775.5,488.0 712.5,488.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="744.0" y="470.9" text-anchor="middle" font-size="11">\</text>
+<polygon points="429.0,488.0 471.0,488.0 471.0,530.0 429.0,530.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="450.0" y="512.9" text-anchor="middle" font-size="11">H</text>
+<polygon points="471.0,488.0 513.0,488.0 513.0,530.0 471.0,530.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="492.0" y="512.9" text-anchor="middle" font-size="11">J</text>
+<polygon points="513.0,488.0 555.0,488.0 555.0,530.0 513.0,530.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="534.0" y="512.9" text-anchor="middle" font-size="11">K</text>
+<polygon points="555.0,488.0 597.0,488.0 597.0,530.0 555.0,530.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="576.0" y="512.9" text-anchor="middle" font-size="11">L</text>
+<polygon points="597.0,488.0 639.0,488.0 639.0,530.0 597.0,530.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="618.0" y="512.9" text-anchor="middle" font-size="11">;</text>
+<polygon points="639.0,488.0 681.0,488.0 681.0,530.0 639.0,530.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="660.0" y="512.9" text-anchor="middle" font-size="11">'</text>
+<polygon points="681.0,488.0 775.5,488.0 775.5,530.0 681.0,530.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="728.2" y="511.8" text-anchor="middle" font-size="8">Enter</text>
+<polygon points="450.0,530.0 492.0,530.0 492.0,572.0 450.0,572.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="471.0" y="554.9" text-anchor="middle" font-size="11">N</text>
+<polygon points="492.0,530.0 534.0,530.0 534.0,572.0 492.0,572.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="513.0" y="554.9" text-anchor="middle" font-size="11">M</text>
+<polygon points="534.0,530.0 576.0,530.0 576.0,572.0 534.0,572.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="555.0" y="554.9" text-anchor="middle" font-size="11">,</text>
+<polygon points="576.0,530.0 618.0,530.0 618.0,572.0 576.0,572.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="597.0" y="554.9" text-anchor="middle" font-size="11">.</text>
+<polygon points="618.0,530.0 660.0,530.0 660.0,572.0 618.0,572.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="639.0" y="554.9" text-anchor="middle" font-size="11">/</text>
+<polygon points="660.0,530.0 733.5,530.0 733.5,572.0 660.0,572.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="696.8" y="553.8" text-anchor="middle" font-size="8">RShift</text>
+<polygon points="733.5,530.0 775.5,530.0 775.5,572.0 733.5,572.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="754.5" y="554.9" text-anchor="middle" font-size="11">Del</text>
+<polygon points="439.5,572.0 555.0,572.0 555.0,614.0 439.5,614.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="497.2" y="595.8" text-anchor="middle" font-size="8">Space</text>
+<polygon points="555.0,572.0 607.5,572.0 607.5,614.0 555.0,614.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="581.2" y="596.9" text-anchor="middle" font-size="11">RFn</text>
+<polygon points="607.5,572.0 660.0,572.0 660.0,614.0 607.5,614.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="633.8" y="596.9" text-anchor="middle" font-size="11">RAlt</text>
+<polygon points="660.0,572.0 712.5,572.0 712.5,614.0 660.0,614.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="686.2" y="596.9" text-anchor="middle" font-size="11">Menu</text>
+<polygon points="712.5,572.0 775.5,572.0 775.5,614.0 712.5,614.0" fill="#f0d8c8" stroke="#333" stroke-linejoin="round"/>
+<text x="744.0" y="595.8" text-anchor="middle" font-size="8">RCtrl</text>
+</svg>

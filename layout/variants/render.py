@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Render layout/variants/opt*.json to <id>.svg (joined + split views) and run overlap checks."""
+import glob
 import json
 import math
 import os
@@ -12,7 +13,6 @@ S = 42.0  # px per key unit
 MARGIN = 30.0
 TOL = 0.01
 BLUE, ORANGE = "#c8d8f0", "#f0d8c8"
-PIVOT_Y = 6.0
 
 
 def width(keys):
@@ -22,6 +22,60 @@ def width(keys):
 def overlaps(a, b):
     return (min(a["x"] + a["w"], b["x"] + b["w"]) - max(a["x"], b["x"]) > TOL and
             min(a["y"] + a["h"], b["y"] + b["h"]) - max(a["y"], b["y"]) > TOL)
+
+
+def rows(keys):
+    return max(k["y"] + k["h"] for k in keys)
+
+
+def sat_overlap(p, q):
+    """True if convex polygons p and q overlap by more than TOL (separating axis test)."""
+    for poly in (p, q):
+        for i in range(len(poly)):
+            x1, y1 = poly[i]
+            x2, y2 = poly[(i + 1) % len(poly)]
+            nx, ny = y1 - y2, x2 - x1
+            n = math.hypot(nx, ny)
+            nx, ny = nx / n, ny / n
+            a = [nx * x + ny * y for x, y in p]
+            b = [nx * x + ny * y for x, y in q]
+            if min(max(a), max(b)) - max(min(a), min(b)) <= TOL:
+                return False
+    return True
+
+
+def check_split(spec):
+    errs = []
+    polys = polys_split(spec)
+    nl = len(spec["left"])
+    for i in range(nl):
+        for j in range(nl, len(polys)):
+            if sat_overlap(polys[i][1], polys[j][1]):
+                errs.append("split: left %s overlaps right %s" % (polys[i][0]["label"], polys[j][0]["label"]))
+    return errs
+
+
+def min_split_clearance(spec):
+    """Smallest distance (u) between any left key and any right key in the split view (corner-to-edge)."""
+    polys = polys_split(spec)
+    nl = len(spec["left"])
+
+    def seg_d(p, a, b):
+        ax, ay = a
+        bx, by = b
+        dx, dy = bx - ax, by - ay
+        t = max(0, min(1, ((p[0] - ax) * dx + (p[1] - ay) * dy) / (dx * dx + dy * dy)))
+        return math.hypot(p[0] - ax - t * dx, p[1] - ay - t * dy)
+
+    best = 1e9
+    for i in range(nl):
+        for j in range(nl, len(polys)):
+            P, Q = polys[i][1], polys[j][1]
+            for A, B in ((P, Q), (Q, P)):
+                for pt in A:
+                    for e in range(4):
+                        best = min(best, seg_d(pt, B[e], B[(e + 1) % 4]))
+    return best
 
 
 def check(spec):
@@ -38,6 +92,7 @@ def check(spec):
         for b in Rs:
             if overlaps(a, b):
                 errs.append("joined: left %s overlaps right %s" % (a["label"], b["label"]))
+    errs += check_split(spec)
     return errs
 
 
@@ -78,7 +133,7 @@ def polys_split(spec):
         for k in spec[half]:
             pts = [(k["x"], k["y"]), (k["x"] + k["w"], k["y"]),
                    (k["x"] + k["w"], k["y"] + k["h"]), (k["x"], k["y"] + k["h"])]
-            out.append((k, rot(px, PIVOT_Y, t, wx, 0.0, pts), col))
+            out.append((k, rot(px, rows(spec[half]), t, wx, 0.0, pts), col))
     return out
 
 
@@ -140,16 +195,18 @@ def render(spec):
 
 def main():
     failed = False
-    for i in range(1, 5):
-        with open(os.path.join(HERE, "opt%d.json" % i)) as f:
+    d = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else HERE
+    for fn in sorted(glob.glob(os.path.join(d, "*.json"))):
+        with open(fn) as f:
             spec = json.load(f)
         errs = check(spec)
         svg = render(spec)
-        with open(os.path.join(HERE, spec["id"] + ".svg"), "w") as f:
+        with open(os.path.join(d, spec["id"] + ".svg"), "w") as f:
             f.write(svg)
         print("%s: left %d keys (%.2fu wide) / right %d keys (%.2fu wide), joined offset %.2fu: %s"
               % (spec["id"], len(spec["left"]), width(spec["left"]), len(spec["right"]),
                  width(spec["right"]), joined_offset(spec), "OK" if not errs else "FAIL"))
+        print("  split min clearance %.2fu" % min_split_clearance(spec))
         for e in errs:
             print("  ERROR:", e)
             failed = True
